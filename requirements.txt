@@ -1,0 +1,3 @@
+pytest>=8.0
+requests>=2.31
+deepeval>=1.0   # only needed for test_4_llm_judge_evaluation.py
